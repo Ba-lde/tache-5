@@ -1,0 +1,13 @@
+ul li{
+    list-style:none;
+    color: rgb(100, 13, 182);
+}
+body{
+    text-align: center;
+}
+.group{
+    font-size: 30px;
+}
+p{
+    text-decoration: underline;
+}
